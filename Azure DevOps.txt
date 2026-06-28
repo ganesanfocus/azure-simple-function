@@ -1,0 +1,13 @@
+Azure DevOps
+1. Azure Function App(Lambda) + API Gateway
+2. Azure AI search with AZURE OpenAI
+3. Azure VM Flask Deployment
+4. Azure Queue Service
+
+Optional
+1. Github CI/CD
+2. Jenkins CI/CD
+3. Promotheus / Graphana Server Monitoring
+
+
+func azure functionapp publish simpleoneapp-5 --python --verbose
